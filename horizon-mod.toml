@@ -5,6 +5,7 @@ description = "Exact 1:1 Rust translation of WaveyCapes (tr7zw) for the Horizon 
 authors = ["tr7zw", "sparticle"]
 api = "0.2"
 side = "client"
+capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
