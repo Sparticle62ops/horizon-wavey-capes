@@ -1,0 +1,12 @@
+id = "waveycapes"
+name = "Wavey Capes"
+version = "0.1.0"
+description = "Exact 1:1 Rust translation of WaveyCapes (tr7zw) for the Horizon native-mod carrier: cape physics simulation, wind modes, support integrations, the config screen and the CustomCapeRenderLayer render path, translated source-for-source."
+authors = ["tr7zw", "sparticle"]
+api = "0.2"
+side = "client"
+
+[native]
+game = "26.4.1"
+horizon = "66610a21ef0f07dd79a9c333f58d96a10c3b4186"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
