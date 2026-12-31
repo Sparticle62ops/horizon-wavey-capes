@@ -11,3 +11,18 @@ capabilities = ["registries"]
 game = "26.4.1"
 horizon = "66610a21ef0f07dd79a9c333f58d96a10c3b4186"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+[[native.module]]
+id = "runtime"
+file = "crates/horizon-client/src/game.rs"
+name = "wavey_capes"
+source = "src/native/wavey_capes_runtime.rs"
+
+[[native.mixin]]
+id = "list"
+target = "horizon_client::game::native_hooks::Game<'_>::native_mods"
+kind = "HEAD"
+helper = "src/mixins/wavey_capes_listed.rs"
+bindings = [
+  { name = "mods", ty = "&mut Vec<crate::game::native_hooks::NativeMod>", value = "&mut *mods" },
+]
